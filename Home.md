@@ -8,7 +8,8 @@
 * Docker on Linux 和 Docker Compose 安装
 
 #### 环境配置
-1. 执行如下命令
+
+执行如下命令
  
 ```
 # Download the Git repo snapshot
@@ -23,7 +24,7 @@ git checkout vnext-engine-zh
 docker-compose pull
 ```
 
-2. 测试
+测试翻译内容
 
 ```
 docker-compose pull
