@@ -3,7 +3,9 @@
 ### Linux/Mac 环境配置
 
 #### 先决条件
-1. Docker for Mac or Docker for Linux 安装
+* Docker for Mac / Docker Toolbox for Mac 安装
+* Docker for Windows / Docker Toolbox for Windows 安装
+* Docker on Linux 和 Docker Compose 安装
 
 #### 环境配置
 1. 执行如下命令
