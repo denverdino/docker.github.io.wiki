@@ -1,0 +1,43 @@
+# 翻译 docker.github.io
+
+### Linux/Mac 环境配置
+
+#### 先决条件
+1. Docker for Mac or Docker for Linux 安装
+
+#### 环境配置
+1. 执行如下命令
+ 
+```
+# Download the Git repo snapshot
+wget http://acs-upload.oss-cn-qingdao.aliyuncs.com/docker.github.io.tar.gz
+tar xzvf docker.github.io.tar.gz
+# Set the proper branch
+cd docker.github.io
+git remote set-url origin https://github.com/denverdino/denverdino.github.io.git
+git fetch
+git checkout vnext-engine-zh
+# Pull docker image for testing
+docker-compose pull
+```
+
+2. 测试
+
+```
+docker-compose pull
+```
+
+在浏览器中打开 "http://localhost:4000"
+
+### 已翻译页面
+
+
+* http://localhost:4000/engine/getstarted/
+* http://localhost:4000/engine/getstarted/step_one/
+* http://localhost:4000/engine/understanding-docker/
+
+### 翻译规范
+
+* [专有名词和常见术语](https://github.com/denverdino/denverdino.github.io/blob/vnext-engine-zh/terminologies.md)
+
+
