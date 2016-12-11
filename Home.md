@@ -8,7 +8,7 @@
 
 #### 环境配置
 
-执行如下命令
+* 执行如下命令
  
 ```
 # Download the Git repo snapshot
@@ -23,10 +23,10 @@ git checkout vnext-engine-zh
 docker-compose pull
 ```
 
-测试翻译内容
+* 测试翻译内容
 
 ```
-docker-compose pull
+docker-compose up
 ```
 
 在浏览器中打开 "http://localhost:4000"
@@ -35,11 +35,14 @@ docker-compose pull
 
 #### 先决条件
 
-* Docker for Windows / Docker Toolbox for Windows 安装
+* Docker for Windows 安装 (切换到Linux容器模式)
+
 #### 环境配置
 
-下载并解压 ```http://acs-upload.oss-cn-qingdao.aliyuncs.com/docker.github.io.tar.gz``` 到指定目录
- 
+* 下载并解压 ```http://acs-upload.oss-cn-qingdao.aliyuncs.com/docker.github.io.tar.gz``` 到指定目录
+* 共享指定目录所在驱动器给 Docker for Windows 
+* 执行如下命令
+
 ```
 # Set the proper branch
 cd docker.github.io
@@ -53,7 +56,7 @@ docker-compose pull
 测试翻译内容
 
 ```
-docker-compose pull
+docker-compose up
 ```
 
 在浏览器中打开 "http://localhost:4000"
